@@ -33,7 +33,7 @@ describe("zurichToday", () => {
 describe("events.json", () => {
   it("is the 22 November 2026 update", () => {
     expect(file.updatedAt).toBe("2026-11-22");
-    expect(file.events).toHaveLength(509);
+    expect(file.events).toHaveLength(523);
     expect(file.categories.some((category) => category.id === "swieta" && category.label === "Święta")).toBe(true);
     const swieta = file.events.filter((event) => eventInCategory(event, "swieta"));
     expect(swieta.length).toBeGreaterThan(40);
